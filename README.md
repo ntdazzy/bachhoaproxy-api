@@ -16,6 +16,7 @@ Tài liệu tích hợp API chính thức và code mẫu (Python / Node.js) củ
 - **Tài liệu REST API & Tương thích KiotProxy / TMProxy:** [https://bachhoaproxy.com/docs](https://bachhoaproxy.com/docs)
 - **21 Công cụ MMO miễn phí 0đ (Check IP, Check Proxy 200 dòng, 2FA Live, WebRTC):** [https://bachhoaproxy.com/tools](https://bachhoaproxy.com/tools)
 - **Fanpage Facebook chính thức:** [https://www.facebook.com/bachhoaproxy/](https://www.facebook.com/bachhoaproxy/)
+- **Zalo hỗ trợ trực tiếp 24/7:** [https://zalo.me/0836503378](https://zalo.me/0836503378) (`0836 503 378`)
 - **Telegram Shop Bot tự động 24/7:** [https://t.me/bhproxy_bot](https://t.me/bhproxy_bot)
 
 ---
